@@ -13,6 +13,7 @@
 
 - 🔭 I build **machine-learning systems** and **full-stack web apps**, end to end.
 - 🌱 Currently deepening **LangChain**, advanced **AI augmentation**, and **NLP**.
+- 📓 I keep a [learning log](https://github.com/Zulqarnain-cc34/til) of things worth remembering, and I'm writing a [Python course](https://zulqarnain-cc34.github.io/python-course/) one lesson at a time.
 - 🐧 Linux tinkerer who lives in the terminal — Neovim, and a hand-rolled Arch / BSPWM [dotfiles](https://github.com/Zulqarnain-cc34/dotfiles) setup.
 - 💬 Ask me about **AI, full-stack, and software design**.
 - 📫 Reach me at **alphatech345@protonmail.com**.
@@ -24,16 +25,16 @@
 
 <table>
   <tr>
+    <td align="center"><a href="https://github.com/Zulqarnain-cc34/python-course"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Zulqarnain-cc34&repo=python-course&theme=tokyonight&hide_border=true" alt="python-course"></a></td>
     <td align="center"><a href="https://github.com/Zulqarnain-cc34/dotfiles"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Zulqarnain-cc34&repo=dotfiles&theme=tokyonight&hide_border=true" alt="dotfiles"></a></td>
-    <td align="center"><a href="https://github.com/Zulqarnain-cc34/LetsChat"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Zulqarnain-cc34&repo=LetsChat&theme=tokyonight&hide_border=true" alt="LetsChat"></a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/Zulqarnain-cc34/Wolframalpha_Langchain"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Zulqarnain-cc34&repo=Wolframalpha_Langchain&theme=tokyonight&hide_border=true" alt="Wolframalpha_Langchain"></a></td>
-    <td align="center"><a href="https://github.com/Zulqarnain-cc34/MoleVision"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Zulqarnain-cc34&repo=MoleVision&theme=tokyonight&hide_border=true" alt="MoleVision"></a></td>
+    <td align="center"><a href="https://github.com/Zulqarnain-cc34/NoterPiper"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Zulqarnain-cc34&repo=NoterPiper&theme=tokyonight&hide_border=true" alt="NoterPiper"></a></td>
+    <td align="center"><a href="https://github.com/Zulqarnain-cc34/reflex-rockets"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Zulqarnain-cc34&repo=reflex-rockets&theme=tokyonight&hide_border=true" alt="reflex-rockets"></a></td>
   </tr>
   <tr>
+    <td align="center"><a href="https://github.com/Zulqarnain-cc34/Quadtree"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Zulqarnain-cc34&repo=Quadtree&theme=tokyonight&hide_border=true" alt="Quadtree"></a></td>
     <td align="center"><a href="https://github.com/Zulqarnain-cc34/Neural-Network-From-Scratch"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Zulqarnain-cc34&repo=Neural-Network-From-Scratch&theme=tokyonight&hide_border=true" alt="Neural-Network-From-Scratch"></a></td>
-    <td align="center"><a href="https://github.com/Zulqarnain-cc34/StyleGenius"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Zulqarnain-cc34&repo=StyleGenius&theme=tokyonight&hide_border=true" alt="StyleGenius"></a></td>
   </tr>
 </table>
 
