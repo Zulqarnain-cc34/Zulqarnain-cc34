@@ -13,7 +13,7 @@
 
 - 🔭 I build **machine-learning systems** and **full-stack web apps**, end to end.
 - 🌱 Currently deepening **LangChain**, advanced **AI augmentation**, and **NLP**.
-- 📓 I keep a [learning log](https://github.com/Zulqarnain-cc34/til) of things worth remembering, and I'm writing a [Python course](https://zulqarnain-cc34.github.io/python-course/) one lesson at a time.
+- 🗺️ I keep an [atlas](https://github.com/Zulqarnain-cc34/atlas) of what I have built and worked through, and I'm writing a [Python course](https://zulqarnain-cc34.github.io/python-course/) one lesson at a time.
 - 🐧 Linux tinkerer who lives in the terminal — Neovim, and a hand-rolled Arch / BSPWM [dotfiles](https://github.com/Zulqarnain-cc34/dotfiles) setup.
 - 💬 Ask me about **AI, full-stack, and software design**.
 - 📫 Reach me at **alphatech345@protonmail.com**.
